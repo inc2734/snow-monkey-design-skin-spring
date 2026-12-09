@@ -7,98 +7,98 @@
 
 add_filter(
 	'theme_mod_accent-color',
-	function() {
+	function () {
 		return '#ee85b5';
 	}
 );
 
 add_filter(
 	'theme_mod_archive-post-layout',
-	function() {
+	function () {
 		return 'right-sidebar';
 	}
 );
 
 add_filter(
 	'theme_mod_post-layout',
-	function() {
+	function () {
 		return 'right-sidebar';
 	}
 );
 
 add_filter(
 	'theme_mod_header-layout',
-	function() {
+	function () {
 		return '1row';
 	}
 );
 
 add_filter(
 	'theme_mod_breadcrumbs-position',
-	function() {
+	function () {
 		return 'content-width';
 	}
 );
 
 add_filter(
 	'theme_mod_header-position',
-	function() {
+	function () {
 		return 'overlay';
 	}
 );
 
 add_filter(
 	'theme_mod_header-position-lg',
-	function() {
+	function () {
 		return 'overlay';
 	}
 );
 
 add_filter(
 	'theme_mod_default-page-header-image',
-	function() {
+	function () {
 		return plugins_url( 'img/pink-1326168_1920.jpg', __FILE__ );
 	}
 );
 
 add_filter(
 	'theme_mod_post-eyecatch',
-	function() {
+	function () {
 		return 'page-header';
 	}
 );
 
 add_filter(
 	'theme_mod_page-eyecatch',
-	function() {
+	function () {
 		return 'page-header';
 	}
 );
 
 add_filter(
 	'snow_monkey_page_header_thumbnail_size',
-	function() {
+	function () {
 		return 'xlarge';
 	}
 );
 
 add_filter(
 	'theme_mod_infobar-content',
-	function() {
+	function () {
 		return false;
 	}
 );
 
 add_filter(
 	'theme_mod_header-content',
-	function() {
+	function () {
 		return false;
 	}
 );
 
 add_filter(
 	'theme_mod_display-header-content-on-mobile',
-	function() {
+	function () {
 		return false;
 	}
 );
